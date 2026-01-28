@@ -6,10 +6,10 @@ resource "random_string" "random" {
 }
 
 resource "aws_s3_bucket" "demo-bucket" {
-  bucket = "demodevops-${random_string.random.result}"
+  bucket = "shiva-devops-${random_string.random.result}"
 
   tags = {
-    Name        = "DemoDevOpsBucket"
+    Name        = "shiv-DevOpsBucket"
     Environment = "Dev"
   }
 }
